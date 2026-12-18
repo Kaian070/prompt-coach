@@ -1,0 +1,3 @@
+interface:
+  display_name: "Prompt Coach"
+  short_description: "Improve a prompt in Auto, Ask or Teach mode"
